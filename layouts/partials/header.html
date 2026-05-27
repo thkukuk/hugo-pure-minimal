@@ -2,7 +2,7 @@
 {{- if .Params.Language }}
 <html lang='{{ .Params.Language }}'>
 {{ else }}
-<html lang='{{ site.LanguageCode | default site.Language.Lang }}'>
+<html lang='{{ site.Language.Locale | default site.Language.Lang }}'>
 {{ end }}
 {{- partial "head/head" . -}}
 
