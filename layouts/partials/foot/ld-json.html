@@ -1,5 +1,5 @@
 {{- $author := or (.Params.Author) (.Site.Params.Author.name) -}}
-{{ if or .IsHome .IsNode -}}
+{{ if .IsBranch -}}
   <script type="application/ld+json">
     {
       "@context": "http://schema.org",
